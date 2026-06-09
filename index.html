@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="is" data-theme="watercolor">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex,nofollow,noarchive" />
+<meta name="googlebot" content="noindex,nofollow,noarchive" />
+<title>Sundskóli Marínar — Ungbarna- og barnasund í Fáskrúðsfirði</title>
+<script>
+  (function(){
+    var allowed = ['watercolor', 'minimal', 'editorial'];
+    var theme = new URLSearchParams(window.location.search).get('theme');
+    if (allowed.indexOf(theme) !== -1) document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>
+<style>
+  .review-variant-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:2147483645;display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid rgba(15,45,55,.16);border-radius:999px;background:rgba(255,255,255,.86);backdrop-filter:blur(16px);box-shadow:0 10px 30px rgba(20,50,65,.14);font:600 13px/1.2 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#183b43}
+  .review-variant-bar strong{font-size:12px;opacity:.72;white-space:nowrap}
+  .review-variant-bar a{color:#245d6b;text-decoration:none;border-radius:999px;padding:7px 10px;background:rgba(47,126,145,.08);white-space:nowrap}
+  .review-variant-bar a.is-active{background:#2f7e91;color:white}
+  @media(max-width:640px){.review-variant-bar{max-width:calc(100vw - 20px);overflow:auto;justify-content:flex-start}.review-variant-bar strong{display:none}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Hanken+Grotesk:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<nav class="review-variant-bar" aria-label="Design variants">
+  <strong>Veldu útlit</strong>
+  <a data-theme-link="watercolor" href="?theme=watercolor">Vatnslitir</a>
+  <a data-theme-link="minimal" href="?theme=minimal">Mínímal</a>
+  <a data-theme-link="editorial" href="?theme=editorial">Ritstíll</a>
+</nav>
+
+<!-- watercolor background washes (only visible in the watercolor direction) -->
+<div class="washes" aria-hidden="true">
+  <span class="w1"></span><span class="w2"></span><span class="w3"></span><span class="w4"></span>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-head" id="topp">
+  <div class="head-inner">
+    <a class="brand" href="#topp" aria-label="Sundskóli Marínar">
+      <img src="assets/logo.png" alt="Sundskóli Marínar merki" />
+      <b>Sundskóli Marínar</b>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#um-marin">Um Marín</a>
+      <a href="#namskeid">Námskeið</a>
+      <a href="#laug">Laug &amp; staðsetning</a>
+      <a href="#verd">Verð</a>
+      <a href="#spurningar">Spurningar</a>
+      <a href="#hafdu-samband">Hafðu samband</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" data-signup href="#" target="_blank" rel="noopener">Skrá áhuga</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Valmynd"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow hero-eyebrow">Ungbarna- og barnasund · Fáskrúðsfjörður</p>
+      <h1 data-tw="headline">Fyrstu sundtökin í öruggum og hlýjum höndum</h1>
+      <p class="lede">Sund fyrir börn frá fyrstu mánuðum. Í gegnum leik, gleði og örugga nánd kynnast litlu sundkappana vatninu á sínum eigin hraða.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" data-signup href="#" target="_blank" rel="noopener">Skrá áhuga</a>
+        <a class="btn btn-ghost btn-lg" href="#namskeid">Sjá námskeiðin</a>
+      </div>
+      <p class="hero-note"><span class="dot"></span> Skráning hefst fljótlega — skráðu áhuga núna og við látum þig vita um leið og opnað er.</p>
+    </div>
+    <div class="hero-badge">
+      <img src="assets/logo.png" alt="Sundskóli Marínar — skjaldbökumerki" />
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section section--alt" id="um-marin">
+  <div class="container about-grid">
+    <div class="about-photo">
+      <image-slot id="marin-portrait" shape="rounded" radius="20" placeholder="Mynd af Marín — dragðu mynd hingað"></image-slot>
+      <div class="seal"><img src="assets/logo.png" alt="" /></div>
+    </div>
+    <div class="about-body">
+      <p class="eyebrow">Um Marín</p>
+      <h2>Reynsla úr íþróttunum, hlýja í lauginni</h2>
+      <p>Marín Laufey Davíðsdóttir hefur alla tíð haft hreyfingu, íþróttir og útivist sem stóran hluta af sínu lífi. Hún er þekkt úr íslensku íþróttalífi fyrir einstakan árangur í glímu, þar sem hún hefur orðið margföld glímudrottning Íslands og verið valin glímukona ársins oftar en einu sinni. Hún hefur einnig leikið körfubolta á háu stigi og komið fram sem öflug fyrirmynd innan íþróttanna.</p>
+      <p>Í Sundskóla Marínar nýtir hún þessa reynslu til að skapa rólegt, hvetjandi og skemmtilegt umhverfi fyrir börn í vatni. Markmiðið er að börnin kynnist vatninu á jákvæðan hátt, efli sjálfstraust sitt og upplifi sundið sem leik, gleði og örugga samveru.</p>
+      <div class="cred-row">
+        <span class="cred"><span class="d"></span> Margföld glímudrottning Íslands</span>
+        <span class="cred"><span class="d"></span> Glímukona ársins</span>
+        <span class="cred"><span class="d"></span> Körfubolti á háu stigi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY EARLY SWIMMING ===================== -->
+<section class="section" id="af-hverju">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Af hverju sund strax?</p>
+      <h2>Sund frá unga aldri leggur dýrmætan grunn</h2>
+      <p>Að kynnast vatninu snemma snýst ekki um að synda hratt — heldur um öryggi, tengsl og vellíðan sem fylgir barninu alla ævi.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="num">01</div>
+        <h3>Öryggi í vatni</h3>
+        <p>Börn læra að vera afslöppuð og örugg í vatni, þekkja það og bregðast rétt við — grunnur sem getur skipt sköpum.</p>
+      </div>
+      <div class="why-card">
+        <div class="num">02</div>
+        <h3>Hreyfiþroski</h3>
+        <p>Vatnið örvar grófhreyfingar, jafnvægi og samhæfingu á mjúkan og náttúrulegan hátt fyrir litla líkama.</p>
+      </div>
+      <div class="why-card">
+        <div class="num">03</div>
+        <h3>Tengsl og traust</h3>
+        <p>Dýrmæt nánd milli barns og foreldris í lauginni byggir upp traust, öryggistilfinningu og góðar minningar.</p>
+      </div>
+      <div class="why-card">
+        <div class="num">04</div>
+        <h3>Vellíðan og svefn</h3>
+        <p>Hreyfing í heitu vatni róar, eykur matarlyst og stuðlar að betri svefni — bæði hjá barni og foreldri.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CLASSES ===================== -->
+<section class="section section--alt" id="namskeid">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Námskeiðin</p>
+      <h2>Hópar eftir aldri og þroska</h2>
+      <p>Hvert námskeið er sniðið að aldri barnsins. Í yngstu hópunum syndir foreldri með barninu í heitri laug.</p>
+    </div>
+    <div class="class-grid">
+      <article class="class-card">
+        <div class="ribbon"></div>
+        <div class="age"><small>Ungbarnasund</small>0–12 mán.</div>
+        <h3>Fyrstu kynni við vatnið</h3>
+        <p>Foreldri og barn saman í heitri laug. Blíð kynni, söngur, snerting og leikur sem byggir upp öryggi frá fyrstu stund.</p>
+      </article>
+      <article class="class-card">
+        <div class="ribbon"></div>
+        <div class="age"><small>Smábarnasund</small>1–3 ára</div>
+        <h3>Leikur og sjálfstæði</h3>
+        <p>Traust, leikur og fyrstu sjálfstæðu hreyfingarnar í vatni. Börnin verða öruggari og djarfari á sínum hraða.</p>
+      </article>
+      <article class="class-card">
+        <div class="ribbon"></div>
+        <div class="age"><small>Barnasund</small>3–6 ára</div>
+        <h3>Grunnsundtök og sjálfstraust</h3>
+        <p>Fyrstu sundtökin, vatnsöryggi og aukið sjálfstraust í gegnum fjölbreyttan og skemmtilegan leik.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== POOL / LOCATION ===================== -->
+<section class="section" id="laug">
+  <div class="container pool-grid">
+    <div class="pool-photo">
+      <image-slot id="pool-photo" shape="rounded" radius="20" placeholder="Mynd af sundlauginni — dragðu mynd hingað"></image-slot>
+    </div>
+    <div class="pool-body">
+      <p class="eyebrow">Laug &amp; staðsetning</p>
+      <h2>Heit laug í hjarta Fáskrúðsfjarðar</h2>
+      <p>Námskeiðin fara fram í sundlauginni í Fáskrúðsfirði — notalegt umhverfi, heitt vatn og rólegheit fyrir bæði börn og foreldra.</p>
+      <ul class="info-list">
+        <li>
+          <span class="ic">⌖</span>
+          <span><b>Sundlaug Fáskrúðsfjarðar</b><span>Búðavegur, 750 Fáskrúðsfjörður <em>(staðfest nánar)</em></span></span>
+        </li>
+        <li>
+          <span class="ic">≋</span>
+          <span><b>Heit kennslulaug</b><span>Þægilegt hitastig sniðið að yngstu sundnemunum.</span></span>
+        </li>
+        <li>
+          <span class="ic">⌂</span>
+          <span><b>Búningsaðstaða</b><span>Góð aðstaða fyrir foreldra og börn til að skipta um föt.</span></span>
+        </li>
+      </ul>
+      <p class="note-soft">Stefnt er að því að bjóða einnig upp á námskeið í fleiri sundlaugum á Austfjörðum síðar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section class="section section--alt" id="verd">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Verð &amp; tímar</p>
+      <h2>Einfalt verð, lítil hópastærð</h2>
+      <p>Hvert námskeið er 8 vikur, einu sinni í viku. Litlir hópar svo hvert barn fái athygli og hlýju.</p>
+    </div>
+    <div class="price-wrap">
+      <div>
+        <span class="draft-tag">◷ Drög — verð staðfest við opnun</span>
+        <div class="price-list">
+          <div class="price-row">
+            <div class="pr-main"><b>Ungbarnasund · 0–12 mán.</b><span>8 vikna námskeið · foreldri syndir með</span></div>
+            <div class="pr-cost"><div class="amt">24.900 kr.</div><div class="per">á barn</div></div>
+          </div>
+          <div class="price-row">
+            <div class="pr-main"><b>Smábarnasund · 1–3 ára</b><span>8 vikna námskeið · foreldri syndir með</span></div>
+            <div class="pr-cost"><div class="amt">22.900 kr.</div><div class="per">á barn</div></div>
+          </div>
+          <div class="price-row">
+            <div class="pr-main"><b>Barnasund · 3–6 ára</b><span>8 vikna námskeið</span></div>
+            <div class="pr-cost"><div class="amt">19.900 kr.</div><div class="per">á barn</div></div>
+          </div>
+        </div>
+        <p class="note-soft">Verð og tímasetningar eru til viðmiðunar og verða staðfest þegar skráning opnar. Systkinaafsláttur kemur til greina.</p>
+      </div>
+      <aside class="price-aside">
+        <h3>Tímar (drög)</h3>
+        <ul class="sched">
+          <li><span>Ungbarnasund</span><span>Lau. kl. 10:00</span></li>
+          <li><span>Smábarnasund</span><span>Lau. kl. 11:00</span></li>
+          <li><span>Barnasund</span><span>Lau. kl. 12:00</span></li>
+        </ul>
+        <a class="btn btn-primary" data-signup href="#" target="_blank" rel="noopener" style="width:100%">Skrá áhuga</a>
+        <p class="note-soft" style="text-align:center">Þú bindur þig ekki — við látum þig bara vita.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section" id="spurningar">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Algengar spurningar</p>
+      <h2>Það sem foreldrar spyrja oftast</h2>
+    </div>
+    <div class="faq faq-grid">
+      <details>
+        <summary>Þarf barnið að kunna eitthvað fyrir fyrsta tíma? <span class="plus"></span></summary>
+        <p>Nei, alls ekki. Við byrjum á byrjuninni og förum á hraða hvers barns. Það eina sem þarf er forvitni og lítil sundföt.</p>
+      </details>
+      <details>
+        <summary>Fer foreldri með í laugina? <span class="plus"></span></summary>
+        <p>Já. Í ungbarna- og smábarnasundi syndir foreldri (eða annar umönnunaraðili) með barninu allan tímann.</p>
+      </details>
+      <details>
+        <summary>Í hverju á barnið að vera? <span class="plus"></span></summary>
+        <p>Yngstu börnin eru í sérstökum bleyjusundbuxum og eldri börn í venjulegum sundfötum. Við sendum nánari upplýsingar fyrir fyrsta tíma.</p>
+      </details>
+      <details>
+        <summary>Hvað eru mörg börn í hverjum hóp? <span class="plus"></span></summary>
+        <p>Hóparnir eru litlir með vilja, svo hvert barn og foreldri fái persónulega athygli og næði.</p>
+      </details>
+      <details>
+        <summary>Hvað ef barnið grætur eða vill ekki? <span class="plus"></span></summary>
+        <p>Það er fullkomlega eðlilegt. Við förum aldrei hraðar en barninu líður vel með og leyfum því að kynnast vatninu í rólegheitum.</p>
+      </details>
+      <details>
+        <summary>Hvernig skrái ég mig? <span class="plus"></span></summary>
+        <p>Smelltu á „Skrá áhuga“ og fylltu út stutt eyðublað. Við höfum samband um leið og næsta námskeið er klárt og skráning opnar.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FACEBOOK ===================== -->
+<section class="section section--alt" id="facebook">
+  <div class="container">
+    <div class="section-head" style="text-align:center; margin-inline:auto;">
+      <p class="eyebrow" style="justify-content:center;">Fylgstu með</p>
+      <h2>Fréttir á Facebook</h2>
+      <p>Allar fréttir, myndir og tilkynningar um skráningu birtast á Facebook-síðu Sundskóla Marínar.</p>
+    </div>
+    <div class="fb-card">
+      <div class="fb-top">
+        <img class="fb-ava" src="assets/logo.png" alt="" />
+        <div><b>Sundskóli Marínar</b><span>Sundskóli · Fáskrúðsfjörður</span></div>
+      </div>
+      <div class="fb-body">
+        <div class="fb-placeholder">
+          <div class="mono">[ facebook-straumur ]</div>
+          <p>Þegar Facebook-síðan er komin í loftið birtast nýjustu færslurnar hér sjálfkrafa.</p>
+          <a class="btn btn-primary" data-facebook href="#" target="_blank" rel="noopener">Opna Facebook-síðuna</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="hafdu-samband">
+  <div class="container contact-grid">
+    <div class="contact-body">
+      <p class="eyebrow">Hafðu samband</p>
+      <h2>Spurningar? Við svörum með glöðu geði</h2>
+      <p>Hafðu samband hvenær sem er — eða skráðu áhuga svo þú missir ekki af næsta námskeiði.</p>
+      <div class="contact-list">
+        <a href="tel:+3548640862">
+          <span class="ic">S</span>
+          <span><small>Sími</small><b style="white-space:nowrap">864 0862</b></span>
+        </a>
+        <a href="mailto:sundskolimarinar@gmail.com">
+          <span class="ic">@</span>
+          <span><small>Netfang</small><b>sundskolimarinar@gmail.com</b></span>
+        </a>
+        <a data-facebook href="#" target="_blank" rel="noopener">
+          <span class="ic">f</span>
+          <span><small>Facebook</small><b>Sundskóli Marínar</b></span>
+        </a>
+        <a data-instagram href="#" target="_blank" rel="noopener">
+          <span class="ic">◎</span>
+          <span><small>Instagram</small><b>@sundskolimarinar</b></span>
+        </a>
+      </div>
+    </div>
+    <div class="contact-card">
+      <h3>Skráðu áhuga í dag</h3>
+      <p>Fylltu út stutt eyðublað og við látum þig vita um leið og skráning á næsta námskeið opnar. Þú bindur þig ekki við neitt.</p>
+      <a class="btn btn-lg" data-signup href="#" target="_blank" rel="noopener">Skrá áhuga</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <img src="assets/logo.png" alt="" />
+    <b>Sundskóli Marínar</b>
+    <small class="sep">© 2026 Sundskóli Marínar · Fáskrúðsfjörður · sundskolimarinar@gmail.com</small>
+  </div>
+</footer>
+
+<!-- ===================== SCRIPTS ===================== -->
+<script src="image-slot.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="app.jsx"></script>
+
+<!-- light vanilla interactions (nav) -->
+<script>
+  (function(){
+    var head = document.querySelector('.site-head');
+    var onScroll = function(){ head.classList.toggle('is-stuck', window.scrollY > 8); };
+    onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+    var toggle = document.getElementById('navToggle');
+    toggle && toggle.addEventListener('click', function(){ document.body.classList.toggle('nav-open'); });
+    document.querySelectorAll('#nav a').forEach(function(a){
+      a.addEventListener('click', function(){ document.body.classList.remove('nav-open'); });
+    });
+  })();
+</script>
+</body>
+</html>
