@@ -247,11 +247,20 @@ html[data-theme="minimal"] .hero-badge img{ animation:none; filter:none; }
 /* ===================== ABOUT ===================== */
 .about-grid{ display:grid; grid-template-columns:.85fr 1.15fr; gap:clamp(32px,6vw,72px); align-items:center; }
 .about-photo{ position:relative; }
-.about-photo image-slot{
-  width:100%; height:auto; aspect-ratio:4/5; box-shadow:var(--shadow);
+.section-photo{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:cover;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.about-photo .section-photo{
+  aspect-ratio:4/5;
   border:6px solid var(--surface);
 }
-html[data-theme="minimal"] .about-photo image-slot{ border-width:1px; border-color:var(--line); }
+.section-photo--portrait{ object-position:center 42%; }
+html[data-theme="minimal"] .about-photo .section-photo{ border-width:1px; border-color:var(--line); }
 .about-photo .seal{
   position:absolute; width:104px; height:104px; right:-26px; bottom:-26px;
   background:var(--surface); border-radius:50%; box-shadow:var(--shadow-sm);
@@ -309,7 +318,7 @@ html[data-theme="editorial"] .class-card .age{ font-weight:500; font-style:itali
 
 /* ===================== POOL / LOCATION ===================== */
 .pool-grid{ display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(28px,5vw,64px); align-items:center; }
-.pool-photo image-slot{ width:100%; height:auto; aspect-ratio:5/4; box-shadow:var(--shadow); }
+.pool-photo .section-photo{ aspect-ratio:4/5; object-position:center center; }
 .pool-body h2{ font-size:clamp(2rem,4.2vw,2.9rem); margin-bottom:20px; }
 .pool-body p{ color:var(--text-soft); font-size:1.08rem; margin-bottom:22px; }
 .info-list{ list-style:none; padding:0; margin:0 0 28px; display:grid; gap:14px; }
