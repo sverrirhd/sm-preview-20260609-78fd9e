@@ -191,6 +191,7 @@ html[data-theme="minimal"] .btn{ border-radius:8px; }
 }
 html[data-theme="editorial"] .brand b{ font-weight:500; }
 .nav{ display:flex; gap:26px; align-items:center; }
+.nav a{ white-space:nowrap; }
 .nav a{
   font-family:var(--font-head); font-weight:500; font-size:.98rem;
   color:var(--text-soft); position:relative; padding:4px 0;
@@ -286,7 +287,7 @@ html[data-theme="editorial"] .why-card .num{ border-radius:2px; }
 .why-card p{ color:var(--text-soft); font-size:1.02rem; }
 
 /* ===================== CLASSES ===================== */
-.class-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(18px,2.4vw,28px); }
+.class-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:clamp(18px,2.4vw,28px); }
 .class-card{
   background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
   padding:clamp(28px,3vw,40px); box-shadow:var(--shadow-sm);
@@ -378,8 +379,10 @@ html[data-theme="editorial"] .price-row .pr-cost .amt{ font-weight:500; }
 .fb-top{ display:flex; align-items:center; gap:14px; padding:18px 22px; border-bottom:1px solid var(--line); }
 .fb-top .fb-ava{ width:46px; height:46px; border-radius:50%; background:#fff; border:1px solid var(--line); padding:3px; }
 .fb-top b{ font-family:var(--font-head); color:var(--teal-ink); display:block; font-size:1rem; }
-.fb-top span{ font-size:.85rem; color:var(--text-soft); }
-.fb-body{ padding:26px 22px; }
+.fb-top span{ font-size:.85rem; color:var(--text-soft); white-space:nowrap; }
+.fb-body{ padding:0; }
+.fb-teaser{ padding:28px 26px 30px; text-align:center; display:grid; gap:20px; justify-items:center; }
+.fb-teaser p{ color:var(--text-soft); font-size:1rem; max-width:38ch; }
 .fb-placeholder{
   border:1.5px dashed var(--line); border-radius:var(--radius-sm); padding:40px 26px; text-align:center;
   background:repeating-linear-gradient(135deg, transparent 0 14px, color-mix(in srgb,var(--sky) 12%, transparent) 14px 28px);
@@ -420,18 +423,84 @@ html[data-theme="editorial"] .contact-list .ic{ border-radius:2px; }
 .foot-inner .sep{ margin-left:auto; }
 .foot-inner small{ color:var(--text-soft); font-size:.9rem; }
 
+/* ===================== NAV VARIANTS ===================== */
+/* A · "inline" — default: tight right-aligned links (base styles above) */
+html[data-nav="inline"] .nav{ gap:24px; }
+html[data-nav="inline"] .nav a{ font-size:.95rem; }
+
+/* B · "pill" — floating rounded bar */
+html[data-nav="pill"] .site-head{ background:transparent; backdrop-filter:none; padding-top:12px; border-bottom:none; }
+html[data-nav="pill"] .head-inner{
+  background:var(--surface); border:1px solid var(--line); border-radius:999px;
+  padding:8px 10px 8px 18px; gap:18px;
+  box-shadow:0 16px 38px -24px rgba(24,86,107,.4);
+}
+html[data-nav="pill"] .site-head.is-stuck .head-inner{ box-shadow:0 18px 44px -22px rgba(24,86,107,.5); }
+html[data-nav="pill"] .brand img{ width:38px; height:38px; }
+html[data-nav="pill"] .brand b{ font-size:1.02rem; }
+html[data-nav="pill"] .nav{ gap:2px; }
+html[data-nav="pill"] .nav a{ font-size:.92rem; padding:9px 14px; border-radius:999px; }
+html[data-nav="pill"] .nav a:hover{ background:var(--bg-alt); }
+html[data-nav="pill"] .nav a::after{ display:none; }
+html[data-nav="pill"] .nav-cta{ padding:12px 24px; }
+
+/* C · "caps" — centered micro-caps, outline CTA */
+html[data-nav="caps"] .head-inner{ position:relative; padding-block:18px; }
+html[data-nav="caps"] .nav a{
+  text-transform:uppercase; font-size:.78rem; letter-spacing:.14em; font-weight:600;
+}
+html[data-nav="caps"] .nav a::after{ bottom:-5px; }
+html[data-nav="caps"] .nav-cta{
+  background:transparent; color:var(--accent); box-shadow:none;
+  border-color:color-mix(in srgb, var(--accent) 55%, transparent);
+}
+html[data-nav="caps"] .nav-cta:hover{ background:var(--accent); color:#fff; transform:translateY(-2px); }
+@media (min-width: 1041px){
+  html[data-nav="caps"] .nav{
+    position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); gap:30px;
+  }
+}
+
 /* ===================== RESPONSIVE ===================== */
+
+/* Tier 1 — nav collapses, hero tightens */
 @media (max-width: 1040px){
   .nav, .nav-cta{ display:none; }
   .nav-toggle{ display:block; }
+  .hero-inner{ gap:32px; }
+  .hero-badge img{ width:min(340px,86%); }
+}
+
+/* Tier 2 — single-column layout */
+@media (max-width: 900px){
   .hero-inner{ grid-template-columns:1fr; text-align:center; }
+  .hero-copy .eyebrow{ justify-content:center; }
   .hero .lede{ margin-inline:auto; }
-  .hero-cta,.hero-note{ justify-content:center; }
+  .hero-cta{ justify-content:center; }
+  .hero-note{ display:block; max-width:46ch; margin-inline:auto; }
+  .hero-note .dot{ display:inline-block; margin-right:8px; vertical-align:baseline; }
   .hero-badge{ order:-1; }
-  .hero-badge img{ width:min(280px,62%); }
+  .hero-badge img{ width:min(220px,52%); }
   .about-grid,.pool-grid,.contact-grid,.price-wrap{ grid-template-columns:1fr; }
-  .why-grid,.class-grid,.faq-grid{ grid-template-columns:1fr; }
-  .about-photo{ width:100%; max-width:380px; justify-self:center; }
+  .faq-grid{ grid-template-columns:1fr; }
+  .about-photo{ width:100%; max-width:400px; justify-self:center; }
+  .pool-photo{ width:100%; max-width:540px; margin-inline:auto; }
+  .section-head{ margin-bottom:clamp(28px,5vw,44px); }
+}
+
+/* Tier 3 — phones */
+@media (max-width: 640px){
+  body{ font-size:17px; }
+  .why-grid{ grid-template-columns:1fr; }
+  .hero-cta .btn{ flex:1 1 auto; }
+  .about-photo .seal{ width:80px; height:80px; right:-6px; bottom:-16px; }
+  .price-row{ flex-wrap:wrap; row-gap:4px; padding:18px 20px; }
+  .price-row .pr-main{ flex:1 1 100%; }
+  .price-row .pr-cost{ text-align:left; display:flex; align-items:baseline; gap:8px; }
+  .contact-card{ padding:30px 24px; }
+  .foot-inner{ flex-direction:column; text-align:center; gap:10px; }
+  .foot-inner .sep{ margin-left:0; }
+  .brand b{ font-size:1rem; }
 }
 
 /* Mobile nav open state */
